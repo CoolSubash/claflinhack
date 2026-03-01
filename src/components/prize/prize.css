@@ -1,0 +1,136 @@
+:root {
+    --claflin-maroon: #6a0f1a;
+    --claflin-orange: #f49b1a;
+  }
+  
+  .prizesSection {
+    padding: 100px 20px;
+    background: radial-gradient(1200px 800px at 20% 20%, rgba(106,15,26,0.8), transparent 60%),
+                radial-gradient(1000px 700px at 85% 30%, rgba(244,155,26,0.35), transparent 55%),
+                #0b0b16;
+    color: white;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .prizesContainer {
+    width: 90%;
+    margin: 0 auto;
+  }
+  
+  .prizesHeader {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  
+  .prizesKicker {
+    letter-spacing: 0.35em;
+    font-size: 14px;
+    opacity: 0.7;
+    font-weight: 800;
+  }
+  
+  .prizesTitle {
+    font-size: clamp(42px, 6vw, 64px);
+    font-weight: 900;
+    margin-top: 12px;
+  }
+  
+  .prizesTitle span {
+    background: linear-gradient(90deg, var(--claflin-orange), #ffd07a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .prizesSub {
+    margin-top: 12px;
+    opacity: 0.75;
+  }
+  
+  /* Prize Cards */
+  .prizeGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+  }
+  
+  .prizeCard {
+    flex: 1 1 300px;
+    padding: 40px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  
+  .prizeCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+  }
+  
+  .prizeBadge {
+    font-weight: 900;
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+  }
+  
+  .prizeAmount {
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 12px;
+  }
+  
+  /* Special Highlight for First Place */
+  .prizeCard.first {
+    background: linear-gradient(135deg, rgba(244,155,26,0.25), rgba(106,15,26,0.3));
+    border: 2px solid var(--claflin-orange);
+    transform: scale(1.05);
+  }
+  
+  .prizeCard.second {
+    border-color: rgba(255,255,255,0.2);
+  }
+  
+  .prizeCard.third {
+    border-color: rgba(255,255,255,0.15);
+  }
+  
+  /* Goodies */
+  .goodiesBox {
+    margin-top: 60px;
+    padding: 40px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, rgba(106,15,26,0.3), rgba(244,155,26,0.15));
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+  
+  .goodiesBox h3 {
+    margin-bottom: 18px;
+    font-size: 24px;
+    color: var(--claflin-orange);
+  }
+  
+  .goodiesBox ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 10px;
+  }
+  
+  .goodiesBox li {
+    opacity: 0.85;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .prizeCard {
+      flex: 1 1 100%;
+    }
+  
+    .prizeCard.first {
+      transform: none;
+    }
+  }

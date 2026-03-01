@@ -1,0 +1,254 @@
+/* navbar.css */
+/* ===== HackClaflin Navbar (Claflin Maroon + Orange Theme) ===== */
+
+:root {
+    --claflin-maroon: #6a0f1a;
+    --claflin-orange: #f49b1a;
+  }
+  
+  
+  .container {
+    width: 90%;
+    margin: 0 auto;
+  }
+  
+  /* ===== NAVBAR ===== */
+  .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: radial-gradient(1200px 800px at 20% 20%, rgba(106,15,26,0.8), transparent 60%),
+    radial-gradient(1000px 700px at 85% 30%, rgba(244,155,26,0.35), transparent 55%),
+    #0b0b16;
+  
+    /* background: linear-gradient(
+      135deg,
+      var(--claflin-maroon) 0%,
+      #8c1d2c 40%,
+      var(--claflin-orange) 100%
+    ); */
+  
+    padding: 0 20px;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  /* inner container */
+  .navbarInner {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* ===== BRAND ===== */
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    user-select: none;
+    text-decoration: none;
+  }
+  
+  .brandMark {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    background: linear-gradient(
+      135deg,
+      var(--claflin-orange),
+      var(--claflin-maroon)
+    );
+  }
+  
+  .brandText {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .brandTitle {
+    font-size: 20px;
+    font-weight: 800;
+    color: white;
+  }
+  
+  .brandSub {
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: rgba(255, 255, 255, 0.8);
+  }
+  
+  /* ===== NAV LINKS ===== */
+  .navLinks {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+  }
+  
+  .navLink {
+    position: relative;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-size: 14px;
+    padding-bottom: 6px;
+  }
+  
+  /* Underline ONLY on hover */
+  .navLink::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+  
+    width: 0%;
+    height: 2px;
+    background: white;
+  
+    transition: width 0.3s ease;
+  }
+  
+  .navLink:hover::after {
+    width: 100%;
+  }
+  
+  /* ===== REGISTER BUTTON ===== */
+  .registerBtn {
+    padding: 10px 22px;
+    border-radius: 30px;
+    border: 2px solid white;
+    cursor: pointer;
+  
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  
+    background: white;
+    color: var(--claflin-maroon);
+  
+    transition: all 0.3s ease;
+  }
+  
+  .registerBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(244, 155, 26, 0.35);
+  }
+  
+  .registerBtn:active {
+    transform: translateY(0px);
+    box-shadow: 0 4px 12px rgba(244, 155, 26, 0.25);
+  }
+  
+  /* ===== HAMBURGER (MOBILE ICON) ===== */
+  .hamburger {
+    display: none;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+  }
+  
+  /* 3 lines positioned absolutely */
+  .hamburger span {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 22px;
+    height: 2px;
+    background: white;
+    transition: all 0.3s ease;
+  }
+  
+  .hamburger span:nth-child(1) {
+    top: 12px;
+  }
+  
+  .hamburger span:nth-child(2) {
+    top: 19px;
+  }
+  
+  .hamburger span:nth-child(3) {
+    top: 26px;
+  }
+  
+  /* ACTIVE STATE: turn into X */
+  .hamburger.active span:nth-child(1) {
+    top: 19px;
+    transform: translateX(-50%) rotate(45deg);
+  }
+  
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .hamburger.active span:nth-child(3) {
+    top: 19px;
+    transform: translateX(-50%) rotate(-45deg);
+  }
+  
+  /* ===== MOBILE MENU ===== */
+  .mobileMenu {
+    background: linear-gradient(135deg, var(--claflin-maroon), var(--claflin-orange));
+    animation: slideDown 0.3s ease forwards;
+  }
+  
+  .mobileMenuInner {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px 0 35px 0;
+  }
+  
+  .mobileLink {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+  
+  .mobileLink:hover {
+    opacity: 0.85;
+  }
+  
+  .navCta {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    font-weight: 700;
+    background: white;
+    color: var(--claflin-maroon);
+    cursor: pointer;
+  }
+  
+  /* Slide animation */
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* ===== MOBILE BREAKPOINT ===== */
+  @media (max-width: 900px) {
+    .navLinks {
+      display: none;
+    }
+  
+    .hamburger {
+      display: block;
+    }
+  }

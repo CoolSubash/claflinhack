@@ -1,0 +1,243 @@
+/* timer.css */
+
+/* Theme (matches your navbar variables) */
+:root {
+    --claflin-maroon: #6a0f1a;
+    --claflin-orange: #a91d1d;
+  
+    /* “Resonated” accent colors for partners (not exact brand colors) */
+    --mlh-accent: #2b6cb0;     /* cool tech blue vibe */
+    --agfirst-accent: #1f7a4d; /* trustworthy green vibe */
+  
+    --card-bg: rgba(255, 255, 255, 0.10);
+    --card-border: rgba(255, 255, 255, 0.18);
+    --text-soft: rgba(255, 255, 255, 0.82);
+    --shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
+  }
+  
+  .timerSection {
+    padding: 64px 20px;
+    background: radial-gradient(1200px 800px at 20% 20%, rgba(106,15,26,0.8), transparent 60%),
+    radial-gradient(1000px 700px at 85% 30%, rgba(244,155,26,0.35), transparent 55%),
+    #0b0b16;
+  
+    /* background:
+      radial-gradient(1200px 800px at 20% 20%, rgba(106, 15, 26, 0.8), transparent 60%),
+      radial-gradient(1000px 700px at 85% 30%, rgba(244, 157, 26, 0.35), transparent 55%),
+      linear-gradient(135deg, var(--claflin-maroon) 0%, #8c1d2ce8 42%, var(--claflin-orange) 100%); */
+  
+    color: white;
+    font-family: "Poppins", sans-serif;
+  
+  }
+  
+  .timerContainer {
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 22px;
+    padding: 36px 28px;
+    background: rgba(0, 0, 0, 0.18);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: var(--shadow);
+  }
+  
+  .timerHeader {
+    text-align: center;
+    margin-bottom: 22px;
+  }
+  
+  .timerKicker {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    letter-spacing: 0.25em;
+    font-weight: 800;
+    text-transform: uppercase;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+  }
+  
+  .timerTitle {
+    margin: 14px 0 6px 0;
+    font-size: 34px;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+  }
+  
+  .timerSub {
+    margin: 0;
+    color: var(--text-soft);
+    font-size: 15px;
+    letter-spacing: 0.03em;
+  }
+  
+  .timerGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin: 26px 0 22px 0;
+  }
+  
+  .timeCard {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 18px;
+    padding: 18px 14px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .timeCard::before {
+    content: "";
+    position: absolute;
+    inset: -40% -40% auto auto;
+    width: 140px;
+    height: 140px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.18), transparent 65%);
+    transform: rotate(18deg);
+  }
+  
+  .timeNum {
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+  }
+  
+  .timeLabel {
+    margin-top: 6px;
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.85);
+  }
+  
+  .timerFooter {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+  }
+  
+  .partnerRow {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .chip {
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    background: rgba(255, 255, 255, 0.10);
+  }
+  
+  .chipClaflin {
+    box-shadow: 0 10px 25px rgba(106, 15, 26, 0.25);
+  }
+  
+  .chipMLH {
+    border-color: rgba(43, 108, 176, 0.55);
+    background: rgba(43, 108, 176, 0.18);
+  }
+  
+  .chipAgFirst {
+    border-color: rgba(31, 122, 77, 0.55);
+    background: rgba(31, 122, 77, 0.18);
+  }
+  
+  .timerActions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .timerBtnPrimary,
+  .timerBtnSecondary {
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 12px 18px;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-size: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+  }
+  
+  .timerBtnPrimary {
+    background: white;
+    color: var(--claflin-maroon);
+    border: 2px solid white;
+  }
+  
+  .timerBtnPrimary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(244, 155, 26, 0.35);
+  }
+  
+  .timerBtnSecondary {
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+  }
+  
+  .timerBtnSecondary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+    opacity: 0.95;
+  }
+  
+  .timerNote {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 13px;
+  }
+  
+  .timerNote .dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 999px;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.18);
+  }
+  
+  /* Mobile */
+  @media (max-width: 900px) {
+    .timerContainer {
+      padding: 28px 18px;
+    }
+  
+    .timerTitle {
+      font-size: 28px;
+    }
+  
+    .timerGrid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+  
+    .timeNum {
+      font-size: 34px;
+    }
+  }
+  
+  @media (max-width: 420px) {
+    .timerGrid {
+      grid-template-columns: 1fr 1fr;
+    }
+  
+    .timeCard {
+      padding: 16px 12px;
+    }
+  }

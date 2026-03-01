@@ -1,0 +1,176 @@
+/* about.css */
+
+/* Uses your theme vars if already defined elsewhere */
+:root {
+    --claflin-maroon: #6a0f1a;
+    --claflin-orange: #f49b1a;
+  }
+  
+  .aboutSection {
+    padding: 90px 20px;
+    background: radial-gradient(1200px 800px at 20% 20%, rgba(106,15,26,0.8), transparent 60%),
+    radial-gradient(1000px 700px at 85% 30%, rgba(244,155,26,0.35), transparent 55%),
+    #0b0b16;
+    color: white;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .aboutWrap {
+    width: 90%;
+    margin: 0 auto;
+  }
+  
+  /* ===== HEADER ===== */
+  .aboutHeader {
+    text-align: center;
+    margin-bottom: 34px;
+  }
+  
+  .aboutKicker {
+    letter-spacing: 0.35em;
+    font-size: 15px;
+    opacity: 0.75;
+    font-weight: 800;
+  }
+  
+  .aboutTitle {
+    font-size: clamp(42px, 6vw, 64px);
+    margin-top: 12px;
+    font-weight: 900;
+    line-height: 1.05;
+  }
+  
+  .aboutTitle span {
+    background: linear-gradient(90deg, var(--claflin-orange), #ffd07a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .aboutLead {
+    margin: 14px auto 0;
+    max-width: 800px;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  
+  /* ===== FLEX BOX LAYOUT ===== */
+  .aboutContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+    justify-content: center;
+    align-items: stretch;
+  }
+  
+  /* Each section block */
+  .aboutCard {
+    flex: 1 1 480px; /* Responsive width */
+    background: rgba(255, 255, 255, 0.05);
+    padding: 34px;
+    border-radius: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    line-height: 1.7;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  
+  /* Hover */
+  .aboutCard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.35);
+    border-color: rgba(255, 255, 255, 0.14);
+  }
+  
+  .aboutCard h3 {
+    margin: 0 0 14px 0;
+    font-size: 22px;
+   
+    font-weight: 900;
+    letter-spacing: 0.02em;
+  }
+  
+  .aboutCard p {
+    margin: 0 0 12px 0;
+    color: rgba(255, 255, 255, 0.76);
+  }
+  
+  /* highlight card */
+  .aboutCard.highlight {
+   
+    border-color: rgba(255, 255, 255, 0.10);
+  }
+  
+  /* ===== Lists ===== */
+  .aboutList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 10px;
+  }
+  
+  .aboutList li {
+    color: rgba(255, 255, 255, 0.78);
+  }
+  
+  /* ===== VALUES (flex boxes) ===== */
+  .aboutValuesCard {
+    flex: 1 1 100%;
+  }
+  
+  .valuesGrid {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: center;
+  }
+  
+  .valueCard {
+    flex: 1 1 210px;
+    padding: 24px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    text-align: center;
+  }
+  
+  .valueCard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+  }
+  
+  .valueEmoji {
+    font-size: 26px;
+  }
+  
+  .valueCard h4 {
+    margin: 10px 0 8px 0;
+    font-size: 16px;
+    font-weight: 900;
+   
+  }
+  
+  .valueCard p {
+    margin: 0;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.72);
+    line-height: 1.6;
+  }
+  
+  /* ===== Responsive tweaks ===== */
+  @media (max-width: 768px) {
+    .aboutSection {
+      padding: 72px 16px;
+    }
+  
+    .aboutCard {
+      flex: 1 1 100%;
+      padding: 26px;
+    }
+  
+    .aboutLead {
+      font-size: 15px;
+    }
+  }

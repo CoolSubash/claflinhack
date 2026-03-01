@@ -1,0 +1,295 @@
+/* schedule.css */
+:root {
+    --claflin-maroon: #6a0f1a;
+    --claflin-orange: #f49b1a;
+  }
+  
+  /* ===== Section ===== */
+  .scheduleSection {
+    padding: 90px 20px;
+    background:
+      radial-gradient(1200px 800px at 20% 20%, rgba(106,15,26,0.65), transparent 60%),
+      radial-gradient(1000px 700px at 85% 30%, rgba(244,155,26,0.30), transparent 55%),
+      #0b0b16;
+    color: white;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .scheduleWrap {
+    width: 90%;
+    margin: 0 auto;
+  }
+  
+  .scheduleHeader {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+  
+  .scheduleKicker {
+    letter-spacing: 0.35em;
+    font-size: 14px;
+    opacity: 0.75;
+    font-weight: 800;
+  }
+  
+  .scheduleTitle {
+    font-size: clamp(36px, 5.2vw, 56px);
+    font-weight: 900;
+    margin-top: 12px;
+    line-height: 1.05;
+  }
+  
+  .scheduleTitle span {
+    background: linear-gradient(90deg, var(--claflin-orange), #ffd07a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .scheduleSub {
+    margin-top: 10px;
+    opacity: 0.72;
+  }
+  
+  /* ===== Summary Card ===== */
+  .scheduleCard {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 20px 55px rgba(0,0,0,0.28);
+  }
+  
+  .scheduleRow {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    gap: 18px;
+    padding: 18px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  
+  .scheduleRow:last-child {
+    border-bottom: none;
+  }
+  
+  .scheduleTime {
+    font-weight: 900;
+    letter-spacing: 0.03em;
+    color: rgba(255,255,255,0.92);
+  }
+  
+  .scheduleBody {
+    min-width: 0;
+  }
+  
+  .scheduleTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  
+  .scheduleItemTitle {
+    font-weight: 900;
+    font-size: 16px;
+  }
+  
+  .scheduleNote {
+    margin-top: 6px;
+    opacity: 0.75;
+    line-height: 1.55;
+    font-size: 14px;
+  }
+  
+  /* ===== Tags ===== */
+  .scheduleTag {
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 8px 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.18);
+    background: rgba(255,255,255,0.08);
+    white-space: nowrap;
+  }
+  
+  .tagBUILD { border-color: rgba(244,155,26,0.55); background: rgba(244,155,26,0.14); }
+  .tagWORKSHOP { border-color: rgba(255,255,255,0.22); background: rgba(255,255,255,0.10); }
+  .tagJUDGING { border-color: rgba(106,15,26,0.60); background: rgba(106,15,26,0.20); }
+  .tagCEREMONY { border-color: rgba(255,255,255,0.22); background: rgba(255,255,255,0.10); }
+  .tagSPEAKER { border-color: rgba(244,155,26,0.55); background: rgba(244,155,26,0.14); }
+  
+  /* ✅ Center button row */
+  .scheduleBtnRow {
+    display: flex;
+    justify-content: center;
+    margin-top: 26px;
+  }
+  
+  /* Button */
+  .scheduleFullBtn {
+    padding: 12px 20px;
+    border-radius: 999px;
+    border: 2px solid white;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-size: 12px;
+    background: white;
+    color: var(--claflin-maroon);
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+  }
+  
+  .scheduleFullBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(244,155,26,0.25);
+  }
+  
+  /* ===== Modal ===== */
+  .scheduleModal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.72);
+    display: grid;
+    place-items: center;
+    z-index: 999;
+    padding: 20px;
+  }
+  
+  .scheduleModalContent {
+    position: relative;
+    width:90%;
+    max-height: 82vh;
+    overflow: auto;
+  
+    background:
+      radial-gradient(900px 500px at 18% 10%, rgba(106,15,26,0.55), transparent 60%),
+      radial-gradient(900px 500px at 90% 18%, rgba(244,155,26,0.25), transparent 55%),
+      #0b0b16;
+  
+    border-radius: 22px;
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 28px 90px rgba(0,0,0,0.55);
+    padding: 26px 22px 20px;
+  }
+  
+  .closeBtn {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.18);
+    background: rgba(255,255,255,0.08);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 900;
+  }
+  
+  .modalHeader {
+    text-align: center;
+    padding: 8px 0 14px;
+  }
+  
+  .modalKicker {
+    letter-spacing: 0.35em;
+    font-size: 12px;
+    opacity: 0.75;
+    font-weight: 800;
+  }
+  
+  .modalTitle {
+    margin: 10px 0 6px;
+    font-size: 26px;
+    font-weight: 900;
+  }
+  
+  .modalSub {
+    margin: 0;
+    opacity: 0.72;
+    font-size: 13px;
+  }
+  
+  .modalList {
+    margin-top: 14px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  
+  .modalRow {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 14px;
+    padding: 14px 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  
+  .modalRow:last-child {
+    border-bottom: none;
+  }
+  
+  .modalTime {
+    font-weight: 900;
+    color: rgba(255,255,255,0.92);
+  }
+  
+  .modalTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .modalItemTitle {
+    font-weight: 900;
+    font-size: 15px;
+  }
+  
+  .modalNote {
+    margin-top: 6px;
+    opacity: 0.74;
+    font-size: 13px;
+    line-height: 1.55;
+  }
+  
+  .modalFooter {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+  }
+  
+  .modalCloseBottom {
+    padding: 12px 18px;
+    border-radius: 999px;
+    border: 2px solid rgba(255,255,255,0.22);
+    background: rgba(255,255,255,0.10);
+    color: white;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  
+  /* Mobile */
+  @media (max-width: 720px) {
+    .scheduleRow {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+  
+    .modalRow {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+  
+    .modalTitle {
+      font-size: 22px;
+    }
+  }

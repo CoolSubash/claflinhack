@@ -1,0 +1,148 @@
+/* sponsorship.css */
+:root {
+    --claflin-maroon: #6a0f1a;
+    --claflin-orange: #f49b1a;
+  }
+  
+  .sponsorSection {
+    padding: 90px 20px;
+    background:
+      radial-gradient(1200px 800px at 20% 20%, rgba(106,15,26,0.65), transparent 60%),
+      radial-gradient(1000px 700px at 85% 30%, rgba(244,155,26,0.30), transparent 55%),
+      #0b0b16;
+    color: white;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .sponsorWrap {
+    width: 90%;
+    margin: 0 auto;
+    
+  }
+  
+  .sponsorHeader {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+  
+  .sponsorKicker {
+    letter-spacing: 0.35em;
+    font-size: 14px;
+    opacity: 0.75;
+    font-weight: 800;
+  }
+  
+  .sponsorTitle {
+    font-size: clamp(36px, 5.2vw, 56px);
+    font-weight: 900;
+    margin-top: 12px;
+    line-height: 1.05;
+  }
+  
+  .sponsorTitle span {
+    background: linear-gradient(90deg, var(--claflin-orange), #ffd07a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .sponsorSub {
+    margin-top: 10px;
+    opacity: 0.72;
+  }
+  
+  /* Main card */
+  .sponsorCard {
+    margin: 0 auto;
+   
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 22px;
+    padding: 34px;
+    box-shadow: 0 20px 55px rgba(0,0,0,0.28);
+    text-align: center;
+  }
+  
+  .sponsorBadge {
+    display: inline-block;
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.16);
+  }
+  
+  .sponsorText {
+    margin-top: 16px;
+    opacity: 0.80;
+    line-height: 1.7;
+  }
+  
+  /* Buttons */
+  .sponsorActions {
+    margin-top: 22px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .sponsorBtnPrimary,
+  .sponsorBtnSecondary {
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 12px 18px;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-size: 12px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+  }
+  
+  .sponsorBtnPrimary {
+    background: white;
+    color: var(--claflin-maroon);
+    border: 2px solid white;
+  }
+  
+  .sponsorBtnPrimary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(244,155,26,0.25);
+  }
+  
+  .sponsorBtnSecondary {
+    background: rgba(255,255,255,0.10);
+    border: 2px solid rgba(255,255,255,0.22);
+    color: white;
+  }
+  
+  .sponsorBtnSecondary:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+  }
+  
+  /* Note */
+  .sponsorNote {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    opacity: 0.80;
+    font-size: 13px;
+  }
+  
+  .sponsorNote .dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 999px;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(255,255,255,0.18);
+  }
+  
+  @media (max-width: 600px) {
+    .sponsorCard {
+      padding: 26px;
+    }
+  }
